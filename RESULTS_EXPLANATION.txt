@@ -1,0 +1,45 @@
+ARCUS MESA PROJECT: RESULTS AND VIVA ANSWERS
+20 worker agents, 25 users, 6 agent types, 6 user profiles
+7 gate configurations x 3 topologies x 10 seeds, 60 steps
+
+WHAT WE BUILT
+A Mesa multi-agent system. An attacker compromises one of 20
+worker agents with a prompt injection. Infection spreads through
+the network in SEIQR states. 25 users keep sending legitimate
+tasks. The Arcus gateway applies five gates, each can be switched
+on or off, so we can measure which gate contains the epidemic
+and what it costs legitimate work, the security tax.
+
+MAIN RESULTS (means over 10 seeds, random mesh)
+- No gates: peak 13.1 of 20 infected, 19.5 ever infected,
+  272 unsafe actions, 100 percent legit completion.
+- Threat gate alone: peak 0.7, ever infected 1.8, containment
+  in about 3.5 steps, 0.6 unsafe actions, 99.1 percent legit
+  completion. Quarantine is the strongest single gate.
+- Identity, policy, DLP and guardrails alone: peak 11 to 13,
+  they slow spread but do not contain it alone.
+- All gates: peak 0.4, ever infected 1.2, 0.2 unsafe actions,
+  but legit completion falls to 91.9 percent and false
+  positives rise. That drop is the security tax.
+Topology matters: star spreads slowest without gates
+(peak 7.8), random mesh fastest (13.1), scale-free in between
+(10.9), because hubs spread infection but fewer links exist.
+Audit hash chain verified valid in every run.
+
+ANSWERS FOR MA'AM
+Why Mesa? "Ma'am, our research is an epidemic simulation over
+a network, which is what Mesa is built for. It gives agent
+classes, network space, scheduling and a DataCollector, with
+no LLM cost and repeatable results."
+Architecture? "Hybrid, centralized because the gateway controls
+all communication, sequential because requests pass through
+five gates one after another."
+Agents and users? "Six agent types and 25 users in 6 profiles.
+The worker population is 20 agents in the network."
+Research gap? "No earlier paper compared gateway interventions
+inside one controlled epidemic model. We measure which gate
+contains fastest and its security tax."
+Limitations? "Parameters are illustrative, not calibrated from
+a real deployment, and 20 workers is a small network. Next
+step is calibration from Agent Smith and AI Worm papers and
+larger populations."
