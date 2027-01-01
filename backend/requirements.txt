@@ -2,3 +2,5 @@ mesa
 networkx
 matplotlib
 pandas
+fastapi
+uvicorn
