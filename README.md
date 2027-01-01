@@ -4,6 +4,12 @@ Containing a Prompt-Injection Epidemic in a Network of AI Agents: An Agent-Based
 
 This is a full-stack web application for the Agent Based Modelling course project by Asra Shaheen (2024-CS-139) and Aiza Nadeem (2024-CS-144), Department of Computer Science, University of Engineering and Technology, Lahore.
 
+## Live deployment
+
+- Netlify frontend: https://arcus-seiqr-abm.netlify.app
+-  Render full-stack service: https://arcus-mesa-fullstack.onrender.com
+The Netlify site hosts the React frontend and sends API requests to the Render backend. The Render link runs the complete frontend and backend together. Free services can sleep when idle, so the first load can take about one minute.
+
 ## What this project shows
 
 AI agents share messages, memory and tools. If one agent is compromised by prompt injection, the malicious instruction can spread to other agents like an epidemic. This project models that spread with an SEIQR model and tests whether the five Arcus gateway gates can contain it, and what each defence costs legitimate work.
